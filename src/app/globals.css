@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  /* Sunset editorial — warm ink + coral ramp (deliberately not indigo SaaS) */
+  --color-ink: #211712;
+  --color-ink-soft: #453329;
+  --color-cream: #fff7ee;
+  --color-sand: #ffedd8;
+  --color-electric-50: #fff4ed;
+  --color-electric-100: #ffe6d5;
+  --color-electric-200: #fec9aa;
+  --color-electric-600: #f2542d;
+  --color-electric-700: #d64524;
+  --color-line: #f0ddd0;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Sample-data badge used wherever prototype numbers appear */
+.sample-badge {
+  @apply inline-flex items-center rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800;
 }
